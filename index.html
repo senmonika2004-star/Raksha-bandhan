@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raksha Bandhan Wishes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffdde1, #ee9ca7);
+            text-align: center;
+            padding: 50px;
+        }
+
+        /* Fade + Slide Up animation */
+        h1, p {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeSlideUp 1.2s ease-out forwards;
+        }
+        h1 {
+            animation-delay: 0.2s;
+            color: #8e44ad;
+        }
+        p {
+            animation-delay: 0.5s;
+        }
+        @keyframes fadeSlideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Button styles */
+        button {
+            background-color: #8e44ad;
+            color: white;
+            padding: 15px 25px;
+            margin: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+            animation: fadeSlideUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        .btn1 { animation-delay: 0.8s; }
+        .btn2 { animation-delay: 1.0s; }
+        .btn3 { animation-delay: 1.2s; }
+        .btn4 { animation-delay: 1.4s; }
+
+        /* Glow / pulse animation for text inside buttons */
+        .glow {
+            animation: glowPulse 2s infinite alternate;
+        }
+        @keyframes glowPulse {
+            0% { text-shadow: 0 0 5px #ffcc00, 0 0 10px #ff9900; }
+            100% { text-shadow: 0 0 20px #ffcc00, 0 0 40px #ff6600; }
+        }
+
+        /* Hover effect */
+        button:hover {
+            background-color: #732d91;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Raksha Bandhan 💖</h1>
+    <p>Click on your name to see your special wish!</p>
+
+    <button class="btn1" onclick="window.location.href='Navin.html'"><span class="glow">Navin</span></button>
+    <button class="btn2" onclick="window.location.href='Pravin.html'"><span class="glow">Pravin</span></button>
+    <button class="btn3" onclick="window.location.href='Robin.html'"><span class="glow">Robin</span></button>
+    <button class="btn4" onclick="window.location.href='Mukil.html'"><span class="glow">Mukil</span></button>
+</body>
+</html>
